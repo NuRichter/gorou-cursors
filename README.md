@@ -192,9 +192,9 @@ Every pose runs at 20 frames per second and loops without a visible jump, for 11
 
 ### What has been tested
 
-GitHub installs the packages on Windows Server 2022 and 2025, Ubuntu 24.04, Debian 12, Fedora, Arch, macOS 15 and macOS 26. It checks that the system really uses the new pointers. On Windows and Linux it also removes them and checks that the old settings are back. All sixteen pointers were also loaded on a normal Windows 11 computer.
+GitHub installs the packages on Windows Server 2022 and 2025, Ubuntu 24.04, Debian 12, Fedora, Arch and macOS 15. It checks that the system really uses the new pointers. On Windows and Linux it also removes them and checks that the old settings are back. All sixteen pointers were also loaded on a normal Windows 11 computer.
 
-Nobody has tried Windows 10, a running KDE, Hyprland or Sway desktop, a BSD, an Intel Mac or macOS 14 yet. If you have one of those, [tell me how it went](https://github.com/NuRichter/gorou-cursors/issues).
+Nobody has tried Windows 10, a running KDE, Hyprland or Sway desktop, a BSD, an Intel Mac, macOS 14 or macOS 26 yet. If you have one of those, [tell me how it went](https://github.com/NuRichter/gorou-cursors/issues).
 
 ## Credits
 
